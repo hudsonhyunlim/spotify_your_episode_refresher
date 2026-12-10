@@ -1,24 +1,114 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T23:20:38.322Z",
+  "updatedAt": "2026-12-10T14:15:38.449Z",
   "added": [
     {
-      "uri": "spotify:episode:02CqRyO97dbBkUoD2tHd5u",
+      "uri": "spotify:episode:03GDJ79cFvbWJIjOQQbRhF",
+      "showId": "6O76IdmhixfijmhTZLIJ8k",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:0dekRSHnrvmAVuoz7M9TgW",
       "showId": "5KIIXMgM9GTi5AepwOYvIZ",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T01:47:18.623Z"
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:0sMURulIovN9U1ROks25B3",
+      "showId": "187EiGtyrelxJ8wXWEfVUa",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:1C3IX4JIzaHiVAJM9tJLf8",
+      "showId": "0XrOqvxlqQI6bmdYHuIVnr",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:1kz2OJNk9pjcJ1MBCzVgyn",
+      "showId": "5RllMBgvDnTau8nnsCUdse",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:3nBxRaD6t8whsyUft9ZrjQ",
+      "showId": "6trLZccWPOTavbIc8ge0f5",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:49bA7ewg8GmmMxkrGWesY9",
+      "showId": "5KIIXMgM9GTi5AepwOYvIZ",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:4Mdc1B7sndLF6MGpmvCQLa",
+      "showId": "42ntT7XnfdbbYetUQu0vu5",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:5bmjLMYUTinB1mXPTOGPfx",
+      "showId": "4X3yDKgVTWRjSd6r0vhgo4",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:61SDZ3NrstQJ2q5wtCD4OV",
+      "showId": "51MrXc7hJQBE2WJf2g4aWN",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:67b22WsRmWcdp4RGhPtD4R",
+      "showId": "2ZFDmgDS2Z6xccP51s1zFQ",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:6IesZ3OzMNgaDxlpfaPzHv",
+      "showId": "7syF2ry9j6nqYc656WHBA7",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:6ngoEeJga5sF5gyUZMzPmw",
+      "showId": "3IM0lmZxpFAY7CwMuv9H4g",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:6o8afQqDuRZd0posjU4iQK",
+      "showId": "6trLZccWPOTavbIc8ge0f5",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:6rQiJ7YcNXZ7AI1z4Fef19",
+      "showId": "2mTUnDkuKUkhiueKcVWoP0",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:7IpOmXA65MU7dhiGJPSnPq",
+      "showId": "3cNrL5nALTDuWbRfabHeOG",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
+      "uri": "spotify:episode:7h1yLHKFPg2YlpYxR4ji9g",
+      "showId": "6f1qkZMOcZqT5UkPqG4U7L",
+      "releaseDate": "2026-12-10",
+      "addedAt": "2026-12-10T14:15:38.449Z"
     },
     {
       "uri": "spotify:episode:0G7qguuGBP30EmlV5bK3oZ",
       "showId": "3cNrL5nALTDuWbRfabHeOG",
       "releaseDate": "2026-12-09",
       "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:0GRmiSxNKretwN45c5J6VX",
-      "showId": "5KIIXMgM9GTi5AepwOYvIZ",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T01:47:18.623Z"
     },
     {
       "uri": "spotify:episode:0OTHghx2bqvizHNLsblx1B",
@@ -81,24 +171,6 @@
       "addedAt": "2026-12-09T23:20:38.322Z"
     },
     {
-      "uri": "spotify:episode:2eNCLmMJgsbHw3xUjcldbB",
-      "showId": "187EiGtyrelxJ8wXWEfVUa",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:2efFWnCObdgdD6GU33f5pS",
-      "showId": "6trLZccWPOTavbIc8ge0f5",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:2sYcGJHtdaOibNbRCrCP3l",
-      "showId": "6trLZccWPOTavbIc8ge0f5",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
       "uri": "spotify:episode:2vufNjFOQNt9lRdoJYpnyH",
       "showId": "1ol0jP8hrNHydiAd38G6B1",
       "releaseDate": "2026-12-09",
@@ -109,6 +181,12 @@
       "showId": "7iQXmUT7XGuZSzAMjoNWlX",
       "releaseDate": "2026-12-09",
       "addedAt": "2026-12-09T23:20:38.322Z"
+    },
+    {
+      "uri": "spotify:episode:3cmZaePhwgGqDSFTaQCWz1",
+      "showId": "1ceFugRcQ9AoIs81K7V0kr",
+      "releaseDate": "2026-12-09",
+      "addedAt": "2026-12-10T14:15:38.449Z"
     },
     {
       "uri": "spotify:episode:3sBF01Odygj6mGZpOJZyFB",
@@ -171,6 +249,12 @@
       "addedAt": "2026-12-09T23:20:38.322Z"
     },
     {
+      "uri": "spotify:episode:5kU23puFurTT5cZ6lefyeO",
+      "showId": "6zYlX5UGEPmNCWacYUJQGD",
+      "releaseDate": "2026-12-09",
+      "addedAt": "2026-12-10T14:15:38.449Z"
+    },
+    {
       "uri": "spotify:episode:5rY8U0mZyRZH25Hyc6M6ra",
       "showId": "3Z6JdCS2d0eFEpXHKI6WqH",
       "releaseDate": "2026-12-09",
@@ -207,20 +291,8 @@
       "addedAt": "2026-12-09T23:20:38.322Z"
     },
     {
-      "uri": "spotify:episode:7FhcujF0yQ9kXWp427xATm",
-      "showId": "3cNrL5nALTDuWbRfabHeOG",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
       "uri": "spotify:episode:7Gdspfvy5slTRPObx0jqBf",
       "showId": "3tmYU34mCKNjJrpsE2uDcB",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:7aDKZBjQc9hkDZn9FHvY1N",
-      "showId": "2ZFDmgDS2Z6xccP51s1zFQ",
       "releaseDate": "2026-12-09",
       "addedAt": "2026-12-09T23:20:38.322Z"
     },
@@ -229,84 +301,27 @@
       "showId": "6f1qkZMOcZqT5UkPqG4U7L",
       "releaseDate": "2026-12-09",
       "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:7oHcljk91qM10ZvXPls1YG",
-      "showId": "3SPqd6V3AyxLV6rlqzRtB4",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:7qvltlCAjaZ93hKF2aSWau",
-      "showId": "6gcw7EF2i70vXXXJnhBNgA",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:7t4xrZCn18YQtSdukuMKMJ",
-      "showId": "4X3yDKgVTWRjSd6r0vhgo4",
-      "releaseDate": "2026-12-09",
-      "addedAt": "2026-12-09T23:20:38.322Z"
-    },
-    {
-      "uri": "spotify:episode:0EslmtXrrnDQiDMJ5xfK3h",
-      "showId": "5as3aKmN2k11yfDDDSrvaZ",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:0TaMXi7CklCJsoeNqHFiPF",
-      "showId": "5vBjKl7N8ZmfKrjjTvATeK",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:0xJQ8L9lSssHgDoJFe4Q37",
-      "showId": "2mTUnDkuKUkhiueKcVWoP0",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:1SyWTioyyVOxdVHzbrka1a",
-      "showId": "2Kh9t2fiR7kE601GH36ajN",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:20m6ZPnJEIMcBxeLFl19st",
-      "showId": "32ADB4Q1RuNcTHrJ6lQ5lX",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:2JvKTkVDhDYoVTIT338rO5",
-      "showId": "2PnWnDNwU3wKesCHCpy252",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:2dDK7kMINFZlCPViOxMnc4",
-      "showId": "0KxdEdeY2Wb3zr28dMlQva",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
-    },
-    {
-      "uri": "spotify:episode:2eLn1bdiRFkcnsApSAiKTR",
-      "showId": "1slNhLdI9aLv1KtmOfxmXL",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-08T10:46:49.988Z"
-    },
-    {
-      "uri": "spotify:episode:2ipz9X38D3MR6DH1NYIQKH",
-      "showId": "55vG1j5hNc1R6J0rO4Yh1h",
-      "releaseDate": "2026-12-08",
-      "addedAt": "2026-12-09T01:47:18.623Z"
     }
   ],
   "everAdded": [
-    "spotify:episode:02CqRyO97dbBkUoD2tHd5u",
+    "spotify:episode:03GDJ79cFvbWJIjOQQbRhF",
+    "spotify:episode:0dekRSHnrvmAVuoz7M9TgW",
+    "spotify:episode:0sMURulIovN9U1ROks25B3",
+    "spotify:episode:1C3IX4JIzaHiVAJM9tJLf8",
+    "spotify:episode:1kz2OJNk9pjcJ1MBCzVgyn",
+    "spotify:episode:3nBxRaD6t8whsyUft9ZrjQ",
+    "spotify:episode:49bA7ewg8GmmMxkrGWesY9",
+    "spotify:episode:4Mdc1B7sndLF6MGpmvCQLa",
+    "spotify:episode:5bmjLMYUTinB1mXPTOGPfx",
+    "spotify:episode:61SDZ3NrstQJ2q5wtCD4OV",
+    "spotify:episode:67b22WsRmWcdp4RGhPtD4R",
+    "spotify:episode:6IesZ3OzMNgaDxlpfaPzHv",
+    "spotify:episode:6ngoEeJga5sF5gyUZMzPmw",
+    "spotify:episode:6o8afQqDuRZd0posjU4iQK",
+    "spotify:episode:6rQiJ7YcNXZ7AI1z4Fef19",
+    "spotify:episode:7IpOmXA65MU7dhiGJPSnPq",
+    "spotify:episode:7h1yLHKFPg2YlpYxR4ji9g",
     "spotify:episode:0G7qguuGBP30EmlV5bK3oZ",
-    "spotify:episode:0GRmiSxNKretwN45c5J6VX",
     "spotify:episode:0OTHghx2bqvizHNLsblx1B",
     "spotify:episode:0e5zvgd83Rlk0uNliPWreE",
     "spotify:episode:0pdDtywZvmL8JZ3CKxW4lf",
@@ -317,11 +332,9 @@
     "spotify:episode:1eYJLhwsLYpTgbGhOyQFxo",
     "spotify:episode:2CvQwYHu3bcuQpGqQolTTN",
     "spotify:episode:2HgaxIqLf4eR8vpzXLGsOE",
-    "spotify:episode:2eNCLmMJgsbHw3xUjcldbB",
-    "spotify:episode:2efFWnCObdgdD6GU33f5pS",
-    "spotify:episode:2sYcGJHtdaOibNbRCrCP3l",
     "spotify:episode:2vufNjFOQNt9lRdoJYpnyH",
     "spotify:episode:3P7KM1DWyycUVLrAZOeN9U",
+    "spotify:episode:3cmZaePhwgGqDSFTaQCWz1",
     "spotify:episode:3sBF01Odygj6mGZpOJZyFB",
     "spotify:episode:4FHYPl9kFNg5DjScp0T8xO",
     "spotify:episode:4lwikTDGm9jevF5uqXMNvn",
@@ -332,16 +345,22 @@
     "spotify:episode:5NxSAbj6wel4R6myW3B6Al",
     "spotify:episode:5XajwYVP2H50nOfDZWYkmn",
     "spotify:episode:5jNm6GKdXAhePqeWf2VpEi",
+    "spotify:episode:5kU23puFurTT5cZ6lefyeO",
     "spotify:episode:5rY8U0mZyRZH25Hyc6M6ra",
     "spotify:episode:6Ic55BoeKrAVde7fMv74HC",
     "spotify:episode:6P2Uh6zBuX1dNviWgPQwP1",
     "spotify:episode:6d1NLkTq3pmduJo4MQuTr8",
     "spotify:episode:77ng8thk1dHBd6SxWm3JPU",
     "spotify:episode:7ClNPhY3dUFeEWpyLc8Dpm",
-    "spotify:episode:7FhcujF0yQ9kXWp427xATm",
     "spotify:episode:7Gdspfvy5slTRPObx0jqBf",
-    "spotify:episode:7aDKZBjQc9hkDZn9FHvY1N",
     "spotify:episode:7i0Pu12uDWTzSllgZIUuCO",
+    "spotify:episode:02CqRyO97dbBkUoD2tHd5u",
+    "spotify:episode:0GRmiSxNKretwN45c5J6VX",
+    "spotify:episode:2eNCLmMJgsbHw3xUjcldbB",
+    "spotify:episode:2efFWnCObdgdD6GU33f5pS",
+    "spotify:episode:2sYcGJHtdaOibNbRCrCP3l",
+    "spotify:episode:7FhcujF0yQ9kXWp427xATm",
+    "spotify:episode:7aDKZBjQc9hkDZn9FHvY1N",
     "spotify:episode:7oHcljk91qM10ZvXPls1YG",
     "spotify:episode:7qvltlCAjaZ93hKF2aSWau",
     "spotify:episode:7t4xrZCn18YQtSdukuMKMJ",
@@ -1284,25 +1303,6 @@
     "spotify:episode:4lJDyk7yMQTlcMZhOVK7PN",
     "spotify:episode:4nWFqJfsXUGb8krxJ9vDBB",
     "spotify:episode:1S094Xl5GhAPY1sPowFbfE",
-    "spotify:episode:2ICSfoBvfwC398iX3XUGGZ",
-    "spotify:episode:3gZlmIXpKZS4WrMIvbZCzt",
-    "spotify:episode:4zeaoNzprBQpn3dc0GqVSt",
-    "spotify:episode:56HjFtMVS7V0JPBWSZP4Cw",
-    "spotify:episode:5htaFg7CZpMBWzFiUzU7ht",
-    "spotify:episode:6VKrwYfsem1vSXB9ODLbTv",
-    "spotify:episode:6ifQLdgZ9On8xufp7PUFO9",
-    "spotify:episode:6wOVLlz9ROiPcx3tu2otcR",
-    "spotify:episode:5rXAIvHLtVnaThXFju2nMm",
-    "spotify:episode:7F4coRrHN0Er1L1u68E0uk",
-    "spotify:episode:7J5hYjUI5cpEYQvQnMnKjh",
-    "spotify:episode:7oW9eJX8AEO7WFrTk827BE",
-    "spotify:episode:7rkODTqIZAP6gbWXmVf0XL",
-    "spotify:episode:0atRXNhxTDDxT3vmsekZDc",
-    "spotify:episode:0d1lQhJL9RoMjnhh8tI0mR",
-    "spotify:episode:0sN4Jt6yTFm3QS6XJLD6gs",
-    "spotify:episode:1T2lvebk9ZTxbUwWCX2k0I",
-    "spotify:episode:1WDP8b9xDTnt9TEeWJLe6T",
-    "spotify:episode:1djGMBqvJmMVvT06TpkhaP",
-    "spotify:episode:1fdqg1LSF6bsYarRqJZ9TN"
+    "spotify:episode:2ICSfoBvfwC398iX3XUGGZ"
   ]
 }
