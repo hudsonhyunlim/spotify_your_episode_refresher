@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:02:50.682Z",
+  "updatedAt": "2026-12-27T05:28:41.098Z",
   "added": [
+    {
+      "uri": "spotify:episode:6Hvk9TBJkJbzuYAWfghRob",
+      "showId": "6trLZccWPOTavbIc8ge0f5",
+      "releaseDate": "2026-12-27",
+      "addedAt": "2026-12-27T05:28:41.098Z"
+    },
     {
       "uri": "spotify:episode:111Doob3RkgSif9XryvBQ2",
       "showId": "6trLZccWPOTavbIc8ge0f5",
@@ -55,12 +61,6 @@
       "showId": "2PnWnDNwU3wKesCHCpy252",
       "releaseDate": "2026-12-25",
       "addedAt": "2026-12-25T21:15:48.541Z"
-    },
-    {
-      "uri": "spotify:episode:0njlsEUW1cTr2CWVwoI0ZC",
-      "showId": "6trLZccWPOTavbIc8ge0f5",
-      "releaseDate": "2026-12-25",
-      "addedAt": "2026-12-25T05:43:06.839Z"
     },
     {
       "uri": "spotify:episode:1MQVbvfTaIoNZEzqjGnLfo",
@@ -304,6 +304,7 @@
     }
   ],
   "everAdded": [
+    "spotify:episode:6Hvk9TBJkJbzuYAWfghRob",
     "spotify:episode:111Doob3RkgSif9XryvBQ2",
     "spotify:episode:1IqfwNnoDPqoh8cBpAHHod",
     "spotify:episode:1SUlHVWtWuQWBIO1LwHsXP",
@@ -313,7 +314,6 @@
     "spotify:episode:7jqWNBNYVIjFp5nZGKGGfm",
     "spotify:episode:7ydog5yGgSjHqdQgwprS4D",
     "spotify:episode:0KsEuh3qRg3hH7IVA8puuE",
-    "spotify:episode:0njlsEUW1cTr2CWVwoI0ZC",
     "spotify:episode:1MQVbvfTaIoNZEzqjGnLfo",
     "spotify:episode:1XiA8IPj16aLEIMi5GJ8xM",
     "spotify:episode:22sqkhEOJz0VwPV8aQPiXJ",
@@ -354,6 +354,7 @@
     "spotify:episode:2DRhtmX8YPZ2RUmzttyFI7",
     "spotify:episode:38HsyjuEb6akvw3WaoPfw9",
     "spotify:episode:3KO8DGYgVSl90d9X0rl0B6",
+    "spotify:episode:0njlsEUW1cTr2CWVwoI0ZC",
     "spotify:episode:1hTEXzqJjYwsF41ShbSLXl",
     "spotify:episode:39sU4K6UhUoulbxirGAqRa",
     "spotify:episode:3PPf348G62aV7Qy9sZneLO",
@@ -1302,7 +1303,6 @@
     "spotify:episode:2mVLVL1URJ8BxxwQfdjQGR",
     "spotify:episode:2nawdAThDTTH0zcEsVaLMX",
     "spotify:episode:3OvQkapVQaSo68HwsEjwzA",
-    "spotify:episode:3ZETITUkeR0wyLHaIWdOJU",
-    "spotify:episode:3mIz5p55Ny5uYDqBg4bJVL"
+    "spotify:episode:3ZETITUkeR0wyLHaIWdOJU"
   ]
 }
